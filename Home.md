@@ -1,8 +1,7 @@
-### Welcome to the Colors_HRMS_Docs wiki!
-    
-   Colors_HRMS:- It is used by business to combine a number of necessary HR function.
-  
-## These are the features we have planned.
+### Welcome to the Colors HR Management system recordings!
+
+
+-> ## These are the features we have planned. <-
  
 1. User Authentication (Employees,Manager,HR)
 2. Online Job Recruitment application.
