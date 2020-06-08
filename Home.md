@@ -1,6 +1,6 @@
-### Welcome to the Colors HR Management system recordings!
+### Welcome to the Colors HR Management system!
 
-   __ * Human resource management System (HRMS) * is the practice of recruiting, hiring, deploying and managing an organization's employees. __
+   ** * Human resource management System (HRMS) * is the practice of recruiting, hiring, deploying and managing an organization's employees. **
 
     A company HR department is usually responsible for creating, putting into effect and overseeing policies governing employee, workers and the relationship of the organization with its employees. Mainly these activities cannot be done with HR memory and pen-paper reminder, so HR management task should have a database, storing all the information of employees in office and managing. So the sake of managing these tasks * Human resource management System (HRMS) * came into exist with recruiting, hiring, deploying and managing an organization's employees internally with platform based environment.
 
