@@ -24,4 +24,4 @@
 7. Easy Employee payroll system.
 8. Regular feeds on activities.
 
-_**These features of Colors makes the HR management task easier and simpler to use.**_ 
+> _**These features of Colors makes the HR management task easier and simpler to use.**_ 
