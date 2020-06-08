@@ -1,4 +1,4 @@
-# Welcome to the Colors HR Management system!
+# Welcome to the Colors HR Management system
 
    **Human resource management System (HRMS)** is the practice of recruiting, hiring, deploying and managing an organization's employees.
 
