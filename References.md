@@ -8,8 +8,8 @@ Colors HRMS will designed based on the features and design of others HR manageme
 3. [Zoho people](https://www.zoho.com/people/)
 
 
-Colors team members to make best user experience contacted couple of HR's so to take few feedback and review to design Colors application.
+> Colors team members to make best user experience contacted couple of HR's so to take few feedback and review to design Colors application.
 
-Some of the HR contacted are
+Some of the contacted HR's are
 * Sadanand - Former HR and Hotel manager in Bangalore.
 
