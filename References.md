@@ -1,2 +1,9 @@
-Add References...
+Colors HRMS will designed based on the features and design of others HR management system in field so that user of Colors HRMS will get best user experience with extra features which make user experience enhance.
+
+
+## Some of the reference of Colors are:
+
+1. Orange HRM 
+2. Odoo App
+3. Zoho people
 
