@@ -5,6 +5,10 @@
 3. Manager
 4. Human Resource Manager
 
+
+***
+
+
 ## Features of Anonymous User:
 
 * Can view the welcome page of website.
