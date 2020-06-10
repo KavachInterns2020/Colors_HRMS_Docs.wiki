@@ -30,3 +30,5 @@
 * Can approve the Job recruitment application.
 * Manage Manager with employee.
 * Can approve the employee and manager Leave request.
+* Assigning Team Manager
+* Managing income, PF and other activity of employee and Manager.
