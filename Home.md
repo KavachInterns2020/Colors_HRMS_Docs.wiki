@@ -23,5 +23,6 @@
 6. Graphical Representation of User performance and analysis.
 7. Easy Employee payroll system.
 8. Regular feeds on activities.
+9. Email notifications.
 
 > _**These features of Colors makes the HR management task easier and simpler to use.**_ 
