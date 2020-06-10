@@ -17,7 +17,7 @@
 
 1. User Authentication (Employees, Manager, HR)
 2. Online Job Recruitment.
-3. Time Sheet.
+3. Time Sheet with check in and check out time.
 4. Leave assignment Request form with Managing with leave granting based on sick leave, paid leave.
 5. Cleaner Employee database Management.
 6. Graphical Representation of User performance and analysis.
