@@ -11,5 +11,5 @@ Colors HRMS will designed based on the features and design of others HR manageme
 Colors team members to make best user experience contacted couple of HR's so to take few feedback and review to design Colors application.
 
 Some of the HR contacted are
-* Sadanand Former HR and Hotel manager in Bangalore.
+* Sadanand - Former HR and Hotel manager in Bangalore.
 
