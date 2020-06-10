@@ -18,13 +18,13 @@
 * Performance analysis of his work.
 * Can manage his profile information.
 
-## Features of Manager User:
+## Features of Manager:
 
 * All features of Employee.
 * Can manage employee details.
 * Can approve the employee Leave request.
 
-## Features of Anonymous User:
+## Features of Human Resource Manager:
 
 * All features of Manager.
 * Can approve the Job recruitment application.
