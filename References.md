@@ -3,7 +3,7 @@ Colors HRMS will designed based on the features and design of others HR manageme
 
 ## Some of the reference of Colors are:
 
-1. Orange HRM 
-2. Odoo App
-3. Zoho people
+1. [Orange HRM](https://www.orangehrm.com/) 
+2. [Odoo App](https://www.odoo.com/)
+3. [Zoho people](https://www.zoho.com/people/)
 
