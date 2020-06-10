@@ -1,0 +1,1 @@
+This will be similar to the job portal applications job seekers can upload the resume and educational documents which is viewed by the HR. if he approves an email notification will be sent. regarding selection process.when the candidate is hired personal details address are collected and stored in our database in an organised manner
