@@ -1,5 +1,5 @@
 
-                               **# ORGANISED EMPLOYEE DATABASE MANAGEMENT SYSTEM**
+                               # **ORGANISED EMPLOYEE DATABASE MANAGEMENT SYSTEM**
 
 
 An employee database software allows you to store, manage and track all employee data. Typically a software used for employee database management is an array of employee profiles containing all their information. It holds a variety of employee personnel fields such as name, age, job title, salary, length of service, etc for an HR to refer from. A good employee database software should be self-service based where the employees themselves can add and edit their information. 
