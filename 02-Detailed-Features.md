@@ -1,4 +1,4 @@
-1. User Authentication (Employees, Manager, HR)
+1. **User Authentication (Employees, Manager, HR)**
 
    This form is displayed when a user logs into Factory Track with a user account that is not linked to an employee. 
    The employee can use this form to sign in as a generic user. As a generic user the employee is able to perform 
@@ -6,13 +6,17 @@
    a generic user, the employee is signed out automatically and must sign in again using the Employee Authentication form 
    before performing another transaction.
 
-2. Online Job Recruitment.
+***
+
+2. **Online Job Recruitment.**
 
     This will be similar to the job portal applications job seekers can upload the resume and educational documents which 
     is viewed by the HR. if he approves an email notification will be sent. regarding selection process.when the candidate 
     is hired personal details address are collected and stored in our database in an organised manner
 
-3. Time Sheet with check in and check out time.
+***
+
+3. **Time Sheet with check in and check out time.**
 
     Timesheet management monitor daily activity, sick leaves, Vacations and overtime with ease and get a clear overview of 
     team workflow.
@@ -22,8 +26,10 @@
             them into productive or unproductive for completing their work task.Through such internet usage monitoring,
             see how your employees spend their days,as well as each person's average productivity
 
+***
 
-4. Leave assignment Request form with Managing with leave granting based on sick leave, paid leave.
+
+4. **Leave assignment Request form with Managing with leave granting based on sick leave, paid leave.**
 
    Leave management is one of the simplest yet crucial HR activities. HR personnel have to ensure compliance with leave 
    policies, guarantee the availability of sufficient staff at all times and also make sure that employee satisfaction is 
@@ -32,12 +38,19 @@
    wherein they can request leaves and access leave benefits. Managers can view and approve leave requests in real time. 
    The system will automatically monitor employee leave requests and evaluate each request against the employee leave 
    balances.
-5. Cleaner Employee database Management.
+
+***
+
+
+5. **Cleaner Employee database Management.**
 
     An employee database software allows you to store, manage and track all employee data. Typically a software used for         employee database management is an array of employee profiles containing all their information. It holds a variety of employee personnel fields such as name, age, job title, salary, length of service, etc for an HR to refer from. A good employee database software should be self-service based where the employees themselves can add and edit their information. 
-    
 
-6. Graphical Representation of User performance and analysis.
+
+***
+
+
+6. **Graphical Representation of User performance and analysis.**
 
     ### User Performance Analysis
 
@@ -60,7 +73,11 @@
     #### Review Appraisee:
     In the final appraisal form, the appraisal committee can review the scores of the appraisee and the appraisers. After     checking their scores they can give recommendations and also decide what kind of training programs he needs to undergo to be able to handle his next job assignments properly.
 
-7. Easy Employee payroll system.
+
+***
+
+
+7. **Easy Employee payroll system.**
     Employee payroll system manage employee detail,manage employee leave,generate employee salary and generate reports and     salary pay slip and extra Allowance and Deduction.
     1. **Employee Management** 
         Here HR is responsible for operate whole system.HR has rights to Add new employee,each employee has a unique 
@@ -72,12 +89,20 @@
     3. **Salary Management**
        HR can generate month wise salary for each employee one by one and generate salary pay slip.
 
-8. Regular feeds on activities.
+
+***
+
+8. **Regular feeds on activities.**
 
    This is done with a sole purpose of assessing and obtaining the progress of a particular task. it also helps to assess 
    the performance of the employee and his/her ability to get the job done in a specific period of time. Each employee 
    reports to the next higher person in authority and in this way, entire work in a particular day can be summarized. 
-9. Email notifications.
+
+
+***
+
+
+9. **Email notifications.**
     Email notification prevent important task from slipping schedules reminder and track items that need attention with e-Reminders.
     1. **HR notification**
          * Discipline expiry date is approaching.
