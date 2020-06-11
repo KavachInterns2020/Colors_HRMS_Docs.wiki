@@ -82,6 +82,8 @@
 
 
 7. **Easy Employee payroll system.**
+
+
     Employee payroll system manage employee detail,manage employee leave,generate employee salary and generate reports and     salary pay slip and extra Allowance and Deduction.
     1. **Employee Management** 
         Here HR is responsible for operate whole system.HR has rights to Add new employee,each employee has a unique 
